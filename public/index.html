@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Job Board</title>
+
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0 auto;
+      max-width: 700px;
+      padding: 20px;
+      background: #f5f7fb;
+    }
+
+    h1, h2 {
+      color: #222;
+    }
+
+    li {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      list-style: none;
+      margin: 10px 0;
+      padding: 15px;
+    }
+
+    ul {
+      padding: 0;
+    }
+
+    input {
+      font-size: 16px;
+      padding: 12px;
+      width: 100%;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      padding: 8px 14px;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    button:disabled {
+      background: #888;
+      cursor: not-allowed;
+    }
+
+    #saved-section {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Job Board</h1>
+
+  <input
+    id="search"
+    placeholder="Search by title, company or place"
+  />
+
+  <h2>Available Jobs</h2>
+  <ul id="jobs"></ul>
+
+  <section id="saved-section">
+    <h2>Saved Jobs</h2>
+    <ul id="saved-jobs"></ul>
+  </section>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
